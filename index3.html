@@ -1,0 +1,179 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .blog-section {
+            padding:50px 20px;
+            background: color #f9f9f9;
+            text-align: center;
+        }
+        .blog-section h2 {
+            font-size:32px;
+            margin-bottom:20px;
+            color: #222;
+            
+        }
+        .intro-text {
+            font-size:20px;
+            color:#555;
+            max-width:700px;
+            margin:0 auto 40px;
+            line-height:40px;
+            
+        
+        }
+        .paiement-methode {
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:20px;
+            
+        }
+        .paiement-box {
+            background:#fff;
+            border:1px solid #ddd;
+            border-radius:12px;
+            padding:20px;
+            width:360px;
+            box-shadow:0 4px 10px, rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .paiement-ligne{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width:100%;
+            gap:10px;
+            margin-bottom:15px;
+        }
+        .icon-paiement{
+            width:40px;
+            height:40px;
+        }
+        .paiement-ligne span {
+            font-weight:600;
+            color:#333;
+            flex-shrink:0;
+        }
+        .paiement-ligne input{
+            flex-grow:1;
+            padding:10px;
+            border:1px solid#ccc;
+            border-radius:18px;
+        }
+        .btn-paiement{
+            background:linear-gradient(to right,#111,#444);
+            color:white;
+            padding:12px 24px;
+            border:none;
+            border-radius:30px;
+            font-size:16px;
+            font-weight:bold;
+            cursor:pointer;
+            transition:0.3s ease;
+            box-shadow:0 4px 12px rgba(0,0,0,0.2);
+            
+        }
+        .btn-paiement :hover{
+            background:linear-gradient(to right,#444,#111);
+            transform:scale(1.O5);
+            box-shadow:0 6px 18px rgba(0,0,0,0.3);
+        }
+        .paiement-disponible{
+            margin-top:40px;
+            font-size:18px;
+            color:#444;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <section class="blog-section">
+        <h2>PAIEMENT</h2>
+        <p class="intro-text">
+        
+        
+            <p> Voici les moyens de paiements qui sont disponibles pour tout vos  l'achat sur notre boutique de vente de meuble et de décoration en ligne.
+            </p>
+         
+
+
+        <div class="paiement-methode">
+            <div class="paiement-box">
+                <div class="paiement-ligne">
+                    <img src="mtn-mobile-money-logo.jpg" alt="mobile money" class="icon-paiement">
+                    <span>Mobile Money</span>
+                    <input type="text"  placeholder="Numéro MoMo" required>
+                </div>
+                <button
+        class="btn-paiement">Accepter le paiement</button>
+            </div>
+            <div class="paiement-box">
+                <div class="paiement-ligne">
+                    <img src="cic_tile_x2.png" alt="carte bancaire" class="icon-paiement">
+                    <spam>Carte Bancaire</spam>
+                    <input type="text"placeholder="Numéro de Carte" required>
+                </div>
+                <button
+                class="btn-paiement">Accepter le paiement</button>
+            </div> 
+            <div class="paiement-box">
+                <div class="paiement-ligne">
+                    <img src="Color-Paypal-Logo.jpg" alt="carte bancaire" class="icon-paiement">
+                    <spam>Paypal</spam>
+                    <input type="text" placeholder="Adresse Paypal">
+                </div>
+                <button
+                class="btn-paiement">Accepter le paiement</button>
+         </div>
+         <style>
+            .upload-section{
+                margin-top: 50px;
+                text-align: center;
+            }
+            .download-label{
+                display: inline-block;
+                background-color: green;
+                color: black;
+                font-weight:bold;
+                padding:10px 20px;
+                border-radius:10px;
+                margin-bottom: 10px;
+                cursor: pointer;
+                margin-top: 30px;
+            }
+            #fileUpload{
+                display: block;
+                margin:10px;
+                font-weight:bold;
+                color:black;
+            }
+            .custon-file-upload{
+                display: inline-block;
+                padding:10px 20px ;
+                color: white;
+                font-weight:bold;
+                border-radius:10px;
+                cursor: pointer;
+            }
+         </style>
+         <div class="upload-section">
+            <label for="#fileUpload"
+            class="custon-file-upload"></label>
+                <input type="file"id=fileUpload>
+                <div
+                class="download-label">Telecharger votre recue de paiement</div>
+    
+         </div>
+            <p class="paiement-disponible">
+                Merci infinement pour votre confiance ! Soyer rassuré ,vos transaction sont entièrement sécurisées et traité en tout confidancialité.
+            </p>
+        
+        
+</body>
+</html>
